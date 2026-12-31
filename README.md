@@ -5,10 +5,10 @@
 [下载 Windows x64 便携版](https://github.com/leo-cheung-itlger/MouseSidekick/releases/latest) · [设计与测试](native/设计.md)
 
 <p align="center">
-  <a href="https://github.com/leo-cheung-itlger/MouseSidekick/releases/latest"><img src="docs/MouseSidekick.png" width="680" alt="MouseSidekick 两个侧键，六种操作。点击下载 Windows x64 便携版"></a>
+  <a href="https://github.com/leo-cheung-itlger/MouseSidekick/releases/latest"><img src="docs/MouseSidekick-wide.png" width="960" alt="MouseSidekick 两个侧键，六种操作。点击下载 Windows x64 便携版"></a>
 </p>
 
-海报为 AI 生成的功能示意图，实际设置界面见下方截图。
+海报为 AI 生成的功能示意图，实际设置界面见下方截图。[下载竖版海报](docs/MouseSidekick-portrait.png)
 
 ## 使用许可
 
