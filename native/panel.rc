@@ -1,0 +1,76 @@
+#pragma code_page(65001)
+#include <windows.h>
+1 ICON "work/sidekick.ico"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "FileDescription", "MouseSidekick 鼠标侧键设置"
+            VALUE "FileVersion", "1.0.0"
+            VALUE "InternalName", "Sidekick"
+            VALUE "OriginalFilename", "Sidekick.exe"
+            VALUE "ProductName", "MouseSidekick"
+            VALUE "ProductVersion", "1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END
+100 DIALOGEX 0,0,344,253
+STYLE DS_SETFONT | DS_CENTER | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX | WS_CLIPCHILDREN
+CAPTION "MouseSidekick  ·  侧键设置"
+FONT 9,"Microsoft YaHei UI"
+BEGIN
+    CONTROL "MouseSidekick", 600, "Static", SS_OWNERDRAW, 12, 7, 139, 24
+    CONTROL "按键映射", 601, "Button", BS_OWNERDRAW | WS_TABSTOP, 191, 8, 68, 22
+    CONTROL "常规设置", 602, "Button", BS_OWNERDRAW | WS_TABSTOP, 261, 8, 70, 22
+    CONTROL "前侧键", 610, "Static", SS_OWNERDRAW, 56, 44, 132, 17
+    CONTROL "后侧键", 611, "Static", SS_OWNERDRAW, 197, 44, 132, 17
+    CONTROL "单击", 612, "Static", SS_OWNERDRAW, 8, 65, 43, 34
+    CONTROL "双击", 613, "Static", SS_OWNERDRAW, 8, 104, 43, 34
+    CONTROL "长按", 614, "Static", SS_OWNERDRAW, 8, 143, 43, 34
+    CONTROL "", 200, "Button", BS_OWNERDRAW | WS_TABSTOP, 56, 65, 132, 34
+    CONTROL "", 203, "Button", BS_OWNERDRAW | WS_TABSTOP, 197, 65, 132, 34
+    CONTROL "", 201, "Button", BS_OWNERDRAW | WS_TABSTOP, 56, 104, 132, 34
+    CONTROL "", 204, "Button", BS_OWNERDRAW | WS_TABSTOP, 197, 104, 132, 34
+    CONTROL "", 202, "Button", BS_OWNERDRAW | WS_TABSTOP, 56, 143, 132, 34
+    CONTROL "", 205, "Button", BS_OWNERDRAW | WS_TABSTOP, 197, 143, 132, 34
+    CONTROL "持续按住", 342, "Button", BS_OWNERDRAW | WS_TABSTOP, 56, 180, 132, 19
+    CONTROL "持续按住", 345, "Button", BS_OWNERDRAW | WS_TABSTOP, 197, 180, 132, 19
+    CONTROL "点击按键即可修改或录入组合", 615, "Static", SS_OWNERDRAW, 14, 201, 235, 15
+    CONTROL "交换前后", 401, "Button", BS_OWNERDRAW | WS_TABSTOP, 256, 199, 74, 18
+    CONTROL "开机自启动", 620, "Button", BS_OWNERDRAW | WS_TABSTOP | NOT WS_VISIBLE, 15, 53, 314, 43
+    EDITTEXT 623, 232, 128, 55, 17, ES_CENTER | ES_NUMBER | WS_TABSTOP | NOT WS_VISIBLE
+    EDITTEXT 624, 232, 174, 55, 17, ES_CENTER | ES_NUMBER | WS_TABSTOP | NOT WS_VISIBLE
+    CONTROL "双击间隔", 621, "Static", SS_OWNERDRAW | WS_CLIPSIBLINGS | NOT WS_VISIBLE, 15, 115, 314, 42
+    CONTROL "长按时间", 622, "Static", SS_OWNERDRAW | WS_CLIPSIBLINGS | NOT WS_VISIBLE, 15, 161, 314, 42
+    CONTROL "启动方式", 625, "Static", SS_OWNERDRAW | NOT WS_VISIBLE, 15, 37, 130, 15
+    CONTROL "手势时间", 626, "Static", SS_OWNERDRAW | NOT WS_VISIBLE, 15, 99, 130, 15
+    CONTROL "恢复默认", 400, "Button", BS_OWNERDRAW | WS_TABSTOP, 10, 225, 65, 21
+    CONTROL "取消", IDCANCEL, "Button", BS_OWNERDRAW | WS_TABSTOP, 191, 225, 56, 21
+    CONTROL "保存并关闭", IDOK, "Button", BS_OWNERDRAW | WS_TABSTOP, 252, 225, 78, 21
+END
+101 DIALOGEX 0,0,537,243
+STYLE DS_SETFONT | DS_CENTER | WS_CAPTION | WS_SYSMENU | WS_CLIPCHILDREN
+CAPTION "选择按键"
+FONT 9,"Microsoft YaHei UI"
+BEGIN
+    CONTROL "", 501, "Static", SS_OWNERDRAW, 11, 8, 345, 25
+    PUSHBUTTON "录入组合键", 502, 361, 10, 68, 21
+    PUSHBUTTON "清空", 503, 434, 10, 43, 21
+    PUSHBUTTON "还原", 504, 482, 10, 43, 21
+    LTEXT "", 505, 12, 38, 510, 13
+    CONTROL "", 506, "Static", SS_ETCHEDVERT, 424, 55, 1, 143
+    PUSHBUTTON "更多按键…", 507, 338, 131, 78, 18
+    LTEXT "最多 5 键  ·  修饰键优先，松开时顺序相反", -1, 12, 218, 300, 14
+    PUSHBUTTON "取消", IDCANCEL, 406, 214, 52, 20
+    DEFPUSHBUTTON "使用组合", IDOK, 463, 214, 62, 20
+END
